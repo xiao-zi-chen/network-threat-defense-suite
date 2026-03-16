@@ -1,0 +1,18 @@
+{
+  "name": "network-threat-defense-suite",
+  "version": "0.1.0",
+  "description": "Defense-focused network threat analysis plugin for Claude Code with MCP tools, Codex skill assets, posture snapshots, coverage summaries, and hardening guidance.",
+  "author": {
+    "name": "91511"
+  },
+  "license": "MIT",
+  "keywords": [
+    "network-defense",
+    "pcap",
+    "threat-detection",
+    "incident-response",
+    "hardening",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

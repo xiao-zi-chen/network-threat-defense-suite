@@ -1,0 +1,13 @@
+{
+  "network-threat-defense": {
+    "type": "stdio",
+    "command": "python",
+    "args": [
+      "${CLAUDE_PLUGIN_ROOT}/scripts/launch_mcp_server.py"
+    ],
+    "env": {
+      "PYTHONUTF8": "1",
+      "PYTHONPATH": "${CLAUDE_PLUGIN_ROOT}"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Network Threat Defense"
+  short_description: "Analyze traffic and produce posture, coverage, and hardening guidance."
+  default_prompt: "Use $network-threat-defense to analyze a PCAP or live capture and return defense posture, coverage gaps, and prioritized hardening actions."
